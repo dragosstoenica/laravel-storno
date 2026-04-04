@@ -1,0 +1,49 @@
+{
+    "name": "storno/laravel-storno",
+    "description": "Laravel package for Storno invoicing API — e-Factura, clients, invoices, webhooks",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "storno", "invoicing", "e-factura", "anaf", "romania"],
+    "homepage": "https://docs.storno.ro",
+    "authors": [
+        {
+            "name": "Storno",
+            "email": "hello@storno.ro",
+            "homepage": "https://storno.ro"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Storno\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Storno\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Storno\\Laravel\\StornoServiceProvider"
+            ],
+            "aliases": {
+                "Storno": "Storno\\Laravel\\Facades\\Storno"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
